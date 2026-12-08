@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Şampiyon moru teması: açık mod değerleri */
+:root {
+  --bg: #faf7ff;
+  --bg-alt: #f3edff;
+  --surface: #ffffff;
+  --text: #1e1433;
+  --muted: #625a78;
+  --line: #e6dcfa;
+  --brand: #7c3aed;
+  --brand-2: #a855f7;
+  --brand-soft: #ede4ff;
+  --brand-ink: #5b21b6;
+  --gold: #f59e0b;
+  --gold-soft: #fff4dc;
+  --gold-ink: #92400e;
+  --danger: #dc2626;
+  --success: #16a34a;
+}
+
+.dark {
+  --bg: #120b22;
+  --bg-alt: #1a1030;
+  --surface: #211640;
+  --text: #f3eeff;
+  --muted: #b1a6cc;
+  --line: #3a2b62;
+  --brand: #a78bfa;
+  --brand-2: #c084fc;
+  --brand-soft: #2e1f57;
+  --brand-ink: #ddd0ff;
+  --gold: #fbbf24;
+  --gold-soft: #3b2a0c;
+  --gold-ink: #fde68a;
+  --danger: #f87171;
+  --success: #4ade80;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-alt: var(--bg-alt);
+  --color-surface: var(--surface);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-2: var(--brand-2);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-ink: var(--brand-ink);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-gold-ink: var(--gold-ink);
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+  --font-sans: var(--font-nunito);
+  --font-display: var(--font-fredoka);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Hero ve vurgulu bloklar için mor degrade (her iki modda da koyu zemin) */
+.hero-bg {
+  background:
+    radial-gradient(circle at 20% 20%, rgb(255 255 255 / 0.12), transparent 40%),
+    radial-gradient(circle at 85% 30%, rgb(245 158 11 / 0.25), transparent 35%),
+    linear-gradient(135deg, #4c1d95 0%, #7c3aed 50%, #a855f7 100%);
+}
+.dark .hero-bg {
+  background:
+    radial-gradient(circle at 20% 20%, rgb(255 255 255 / 0.06), transparent 40%),
+    radial-gradient(circle at 85% 30%, rgb(245 158 11 / 0.18), transparent 35%),
+    linear-gradient(135deg, #1e0b44 0%, #3b1a7a 55%, #5b21b6 100%);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+}
+
+.input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  padding: 0.65rem 0.9rem;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.input:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 25%, transparent);
+}
+.input[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+.dark .input {
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
