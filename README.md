@@ -54,6 +54,11 @@ Yerelde `local.db` dosyası, yayında Turso kullanılır. Tablolar ilk istekte o
 | `basvurular` | Öğrenci, veli ve sınav bilgileri, onaylar |
 | `ayarlar` | Kurum adı, logo gibi ayarlar |
 
+> ⚠️ **Önemli:** Projede kullanılan Next.js sürümünde (16.4.3) bilinen bir güvenlik açığı bulunmaktadır ve bu sürümle `npm run build` çalışmaz. Projeyi kullanmadan önce Next.js'i güncel sürüme yükseltmenizi öneririz:
+> ```bash
+> npm install next@latest eslint-config-next@latest
+> ```
+
 ### Yerelde çalıştırma
 
 ```bash
@@ -104,6 +109,11 @@ Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Motion, Turso/lib
 
 ### Database
 `local.db` locally and Turso in production. Tables (`sinavlar` exams, `oduller` prizes, `basvurular` applications, `ayarlar` settings) are created and seeded automatically on the first request.
+
+> ⚠️ **Important:** The Next.js version used in this project (16.4.3) has a known security vulnerability, and `npm run build` does not run with it. We recommend upgrading Next.js to the latest version before using the project:
+> ```bash
+> npm install next@latest eslint-config-next@latest
+> ```
 
 ### Getting started
 ```bash
