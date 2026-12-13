@@ -53,7 +53,7 @@ export default async function KvkkPage() {
         <li>Kurumun hukuki yükümlülüğünü yerine getirebilmesi için zorunlu olması (m.5/2-ç)</li>
         <li>Bir hakkın tesisi, kullanılması veya korunması için zorunlu olması (m.5/2-e)</li>
         <li>Temel hak ve özgürlüklerinize zarar vermemek kaydıyla Kurumun meşru menfaati (m.5/2-f)</li>
-        <li>Yukarıdakilerin kapsamı dışında kalan işlemler ve Türkiye dışına aktarım için <strong>açık rızanız</strong> (m.5/1, m.9)</li>
+        <li>Yukarıdakilerin kapsamı dışında kalan işlemler ve yurt dışına aktarım için <strong>açık rızanız</strong> (m.5/1, m.9)</li>
       </ul>
 
       <h2>5. Toplanma yöntemi</h2>
@@ -67,7 +67,7 @@ export default async function KvkkPage() {
         <li>Sitenin barındırıldığı ve verilerin saklandığı bulut hizmet sağlayıcılarına (ör. Vercel Inc., Turso / ChiselStrike Inc.)</li>
       </ul>
       <p>
-        aktarılabilecektir. Bu hizmet sağlayıcıların sunucuları <strong>Türkiye dışında</strong> bulunabileceğinden, Türkiye dışına aktarım KVKK&apos;nın
+        aktarılabilecektir. Bu hizmet sağlayıcıların sunucuları <strong>yurt dışında</strong> bulunabileceğinden, yurt dışına aktarım KVKK&apos;nın
         9. maddesi uyarınca açık rızanıza dayanılarak gerçekleştirilmektedir. Verileriniz reklam veya pazarlama amacıyla üçüncü kişilere satılmaz ve
         paylaşılmaz.
       </p>
@@ -82,7 +82,7 @@ export default async function KvkkPage() {
       <ul>
         <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme ve işlenmişse buna ilişkin bilgi talep etme,</li>
         <li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
-        <li>Türkiye&apos;de veya Türkiye dışında aktarıldığı üçüncü kişileri bilme,</li>
+        <li>Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,</li>
         <li>Eksik veya yanlış işlenmişse düzeltilmesini isteme,</li>
         <li>KVKK&apos;nın 7. maddesindeki şartlar çerçevesinde silinmesini veya yok edilmesini isteme,</li>
         <li>Düzeltme ve silme işlemlerinin, verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li>

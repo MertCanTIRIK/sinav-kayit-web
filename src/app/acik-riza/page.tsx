@@ -21,7 +21,7 @@ export default function AcikRizaPage() {
         </li>
         <li>Bu verilerin, aydınlatma metninde belirtilen saklama süresi boyunca elektronik ortamda saklanmasına,</li>
         <li>
-          Bu verilerin, sitenin barındırıldığı ve verilerin saklandığı <strong>Türkiye dışında bulunan</strong> bulut hizmet sağlayıcılarının sunucularına
+          Bu verilerin, sitenin barındırıldığı ve verilerin saklandığı <strong>yurt dışında bulunan</strong> bulut hizmet sağlayıcılarının sunucularına
           aktarılmasına ve orada saklanmasına,
         </li>
         <li>Sınav, sonuç, ödül ve etüt hizmetleri hakkında telefon, SMS ve e-posta yoluyla benimle iletişime geçilmesine</li>
