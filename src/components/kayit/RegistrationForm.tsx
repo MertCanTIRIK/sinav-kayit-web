@@ -395,7 +395,7 @@ function FormSteps({ sinavlar, initialSinavId }: FormProps) {
                     <Consent checked={onay.riza} onChange={(v) => { setOnay({ ...onay, riza: v }); clear("onay.riza"); }} error={errors["onay.riza"]}>
                       Öğrencinin ve velinin <strong>T.C. kimlik numarası</strong>, kimlik, iletişim ve adres bilgilerinin{" "}
                       <Link href="/acik-riza" target="_blank" className="font-bold text-brand underline">Açık Rıza Metni</Link>&apos;nde belirtilen şekilde
-                      işlenmesine, saklanmasına ve yurt dışındaki sunucularda barındırılmasına açık rıza veriyorum.
+                      işlenmesine, saklanmasına ve Türkiye dışındaki sunucularda barındırılmasına açık rıza veriyorum.
                     </Consent>
                     <Consent checked={onay.sozlesme} onChange={(v) => { setOnay({ ...onay, sozlesme: v }); clear("onay.sozlesme"); }} error={errors["onay.sozlesme"]}>
                       <Link href="/kullanici-sozlesmesi" target="_blank" className="font-bold text-brand underline">Kullanıcı Sözleşmesi</Link>&apos;ni okudum ve kabul ediyorum.
